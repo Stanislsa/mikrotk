@@ -1,0 +1,12 @@
+.venv/
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+.env
+backend/.env
+frontend/.env
+infrastructure/logs/*.log
+infrastructure/run/*.pid
+frontend/playwright-report/
+frontend/test-results/

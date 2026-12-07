@@ -1,0 +1,54 @@
+:root {
+  color-scheme: light;
+  --color-primary-50: #e8f6f5;
+  --color-primary-100: #d1eeeb;
+  --color-primary-400: #329a91;
+  --color-primary-500: #187f77;
+  --color-primary-600: #126c66;
+  --color-primary-700: #0e5752;
+  --color-success: #24825a;
+  --color-warning: #a56a16;
+  --color-danger: #b94343;
+  --color-info: #386c9d;
+  --color-dark-bg: #101a22;
+  --color-dark-surface: #18252f;
+  --color-dark-border: #2c3c47;
+  --color-bg: #f3f5f4;
+  --color-surface: #fff;
+  --color-border: #dce2df;
+  --color-text: #1d2b32;
+  --color-text-muted: #697980;
+  --sidebar-bg: #14232c;
+  --sidebar-text: #c5d0d3;
+  --sidebar-muted: #8fa0a5;
+  --sidebar-active: #1e3d43;
+  --spacing-xs: .25rem;
+  --spacing-sm: .5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+  --font-sans: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", Consolas, monospace;
+  --radius-sm: .25rem;
+  --radius-md: .5rem;
+  --radius-lg: .7rem;
+  --shadow-sm: 0 1px 2px rgb(24 39 46 / .05);
+  --shadow-md: 0 8px 24px rgb(24 39 46 / .08);
+  --transition-fast: 150ms ease;
+  --transition-base: 220ms ease;
+}
+.dark {
+  color-scheme: dark;
+  --color-bg: #101a22;
+  --color-surface: #18252f;
+  --color-border: #2c3c47;
+  --color-text: #e4ebec;
+  --color-text-muted: #9daeb2;
+  --sidebar-bg: #0c151c;
+  --sidebar-text: #c5d0d3;
+  --sidebar-muted: #8fa0a5;
+  --sidebar-active: #1e3d43;
+  --color-primary-50: #1e3d43;
+  --color-primary-700: #a9ded8;
+}
